@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="CYBER GUARD X - Public digital safety and cybersecurity awareness platform.">
+
+  <title>CYBER GUARD X | Digital Protection</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="background-effects" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+</div>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar" id="main-sidebar">
+
+    <a class="brand" href="#" aria-label="Cyber Guard X home">
+      <span class="brand-mark">⬡</span>
+      <span>CYBER GUARD <b>X</b></span>
+    </a>
+
+    <p class="tagline">YOUR DIGITAL WORLD. YOUR PROTECTION.</p>
+
+    <div class="sidebar-divider"></div>
+
+    <p class="nav-label" data-en="MAIN MENU" data-ta="முக்கிய மெனு">MAIN MENU</p>
+
+    <button class="nav-item active" data-home type="button">
+      <span class="nav-icon">⌂</span>
+      <span data-en="Dashboard" data-ta="டாஷ்போர்டு">Dashboard</span>
+    </button>
+
+    <p class="nav-label" data-en="SECURITY TOOLS" data-ta="பாதுகாப்புக் கருவிகள்">SECURITY TOOLS</p>
+
+    <button class="nav-item" data-tool="Phishing Detector" type="button">
+      <span class="nav-icon">↗</span>
+      <span data-en="Phishing Detector" data-ta="பிஷிங் சரிபார்ப்பு">Phishing Detector</span>
+    </button>
+
+    <button class="nav-item" data-tool="Deepfake Checker" type="button">
+      <span class="nav-icon">▧</span>
+      <span data-en="Deepfake Checker" data-ta="டீப்ஃபேக் சரிபார்ப்பு">Deepfake Checker</span>
+    </button>
+
+    <button class="nav-item" data-tool="File Protection" type="button">
+      <span class="nav-icon">▤</span>
+      <span data-en="File Protection" data-ta="கோப்பு பாதுகாப்பு">File Protection</span>
+    </button>
+
+    <button class="nav-item" data-tool="Login Security" type="button">
+      <span class="nav-icon">⌑</span>
+      <span data-en="Login Security" data-ta="உள்நுழைவு பாதுகாப்பு">Login Security</span>
+    </button>
+
+    <button class="nav-item" data-tool="App Privacy Checker" type="button">
+      <span class="nav-icon">▣</span>
+      <span data-en="App Privacy" data-ta="செயலி தனியுரிமை">App Privacy</span>
+    </button>
+
+    <button class="nav-item" data-tool="Password Health Checker" type="button">
+      <span class="nav-icon">⌘</span>
+      <span data-en="Password Checker" data-ta="கடவுச்சொல் சரிபார்ப்பு">Password Checker</span>
+    </button>
+
+    <p class="nav-label" data-en="SMART ASSISTANCE" data-ta="சிறப்பு உதவி">SMART ASSISTANCE</p>
+
+    <button class="nav-item" data-tool="CAMSHIELD" type="button">
+      <span class="nav-icon">◉</span>
+      <span>CAMSHIELD</span>
+    </button>
+
+    <button class="nav-item" data-tool="CYBER AI GUIDE" type="button">
+      <span class="nav-icon">✧</span>
+      <span data-en="AI Guide" data-ta="AI வழிகாட்டி">AI Guide</span>
+    </button>
+
+    <p class="nav-label" data-en="SUPPORT CENTER" data-ta="உதவி மையம்">SUPPORT CENTER</p>
+
+    <button class="nav-item" data-tool="Scam Awareness Center" type="button">
+      <span class="nav-icon">◎</span>
+      <span data-en="Scam Awareness" data-ta="மோசடி விழிப்புணர்வு">Scam Awareness</span>
+    </button>
+
+    <button class="nav-item" data-tool="Cyber Help Center" type="button">
+      <span class="nav-icon">?</span>
+      <span data-en="Cyber Help" data-ta="சைபர் உதவி">Cyber Help</span>
+    </button>
+
+    <div class="sidebar-bottom">
+
+      <div class="sidebar-status">
+        <span class="status-dot"></span>
+        <div>
+          <strong data-en="SYSTEM STATUS" data-ta="அமைப்பு நிலை">SYSTEM STATUS</strong>
+          <small data-en="Phase 1 Prototype" data-ta="முதல் கட்ட மாதிரி">Phase 1 Prototype</small>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        CYBER GUARD X <span>© 2026</span>
+      </div>
+
+    </div>
+
+  </aside>
+
+  <!-- MOBILE BACKDROP -->
+
+  <button
+    class="sidebar-backdrop"
+    id="sidebar-backdrop"
+    type="button"
+    aria-label="Close navigation menu"
+    tabindex="-1">
+  </button>
+
+  <!-- MAIN CONTENT -->
+
+  <main class="main">
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+      <!-- ANIMATED THREE BAR MENU -->
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-sidebar">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
+      <div class="topbar-heading">
+
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          <span data-en="PUBLIC DIGITAL SAFETY PLATFORM" data-ta="பொது டிஜிட்டல் பாதுகாப்பு தளம்">
+            PUBLIC DIGITAL SAFETY PLATFORM
+          </span>
+        </p>
+
+        <h1 data-en="Security Dashboard" data-ta="பாதுகாப்பு டாஷ்போர்டு">
+          Security Dashboard
+        </h1>
+
+        <p class="subheading"
+           data-en="Your personal space for digital protection and awareness."
+           data-ta="டிஜிட்டல் பாதுகாப்பு மற்றும் விழிப்புணர்வுக்கான உங்கள் தளம்.">
+          Your personal space for digital protection and awareness.
+        </p>
+
+      </div>
+
+      <div class="topbar-actions">
+
+        <div class="system-indicator">
+          <span class="status-dot"></span>
+          <span data-en="SYSTEM ONLINE" data-ta="அமைப்பு செயல்பாட்டில்">SYSTEM ONLINE</span>
+        </div>
+
+        <button class="language-button" id="language-toggle" type="button">
+          <span>文</span>
+          தமிழ் / EN
+        </button>
+
+      </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <div class="hero-tag">
+          <span class="status-dot"></span>
+          DIGITAL SAFETY • SMART PROTECTION
+        </div>
+
+        <p class="eyebrow">WELCOME TO CYBER GUARD X</p>
+
+        <h2 data-en="Protect your digital world."
+            data-ta="உங்கள் டிஜிட்டல் உலகைப் பாதுகாப்போம்.">
+          Protect your digital world.
+        </h2>
+
+        <p class="hero-description"
+           data-en="Explore practical security tools, understand online risks, and build safer digital habits."
+           data-ta="பயனுள்ள பாதுகாப்புக் கருவிகளைப் பயன்படுத்தி, இணைய ஆபத்துகளைப் புரிந்துகொண்டு, பாதுகாப்பான டிஜிட்டல் பழக்கங்களை வளர்த்துக்கொள்ளுங்கள்.">
+          Explore practical security tools, understand online risks, and build safer digital habits.
+        </p>
+
+        <div class="hero-actions">
+
+          <button class="primary-button"
+                  type="button"
+                  data-tool="CYBER AI GUIDE"
+                  data-en="✦ Talk to AI Guide"
+                  data-ta="✦ AI வழிகாட்டியிடம் பேசு">
+            ✦ Talk to AI Guide
+          </button>
+
+          <span class="hero-note">
+            <span class="status-dot"></span>
+            <span data-en="10 protection modules" data-ta="10 பாதுகாப்புக் கருவிகள்">
+              10 protection modules
+            </span>
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- AI ROBOT ANIMATION -->
+
+      <div class="ai-center-stage" aria-label="CYBER AI GUIDE">
+
+        <div class="ai-orbit orbit-one"></div>
+        <div class="ai-orbit orbit-two"></div>
+        <div class="ai-orbit orbit-three"></div>
+
+        <div class="orbit-node node-one"></div>
+        <div class="orbit-node node-two"></div>
+        <div class="orbit-node node-three"></div>
+
+        <div class="ai-core">
+
+          <div class="core-glow"></div>
+
+          <div class="robot-face" aria-hidden="true">
+            <span class="robot-antenna"></span>
+            <span class="robot-ear ear-left"></span>
+            <span class="robot-ear ear-right"></span>
+            <span class="robot-eye eye-left"></span>
+            <span class="robot-eye eye-right"></span>
+            <span class="robot-mouth"></span>
+          </div>
+
+        </div>
+
+        <div class="ai-center-copy">
+
+          <span class="ai-name">CYBER AI GUIDE</span>
+
+          <span class="ai-description"
+                data-en="YOUR DIGITAL ASSISTANT"
+                data-ta="உங்கள் டிஜிட்டல் உதவியாளர்">
+            YOUR DIGITAL ASSISTANT
+          </span>
+
+          <span class="ai-ready">
+            <span class="status-dot"></span>
+            <span data-en="ASSISTANT READY" data-ta="உதவியாளர் தயார்">ASSISTANT READY</span>
+          </span>
+
+          <button class="text-button"
+                  type="button"
+                  data-tool="CYBER AI GUIDE">
+            <span data-en="Start Conversation" data-ta="உரையாடலைத் தொடங்கு">Start Conversation</span>
+            <span>→</span>
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- OVERVIEW -->
+
+    <section class="overview-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SYSTEM OVERVIEW</p>
+          <h2 data-en="Your Protection Center" data-ta="உங்கள் பாதுகாப்பு மையம்">
+            Your Protection Center
+          </h2>
+        </div>
+
+        <span class="module-count">
+          <span class="count-dot"></span>
+          10 MODULES
+        </span>
+      </div>
+
+      <div class="overview-grid">
+
+        <div class="overview-card">
+          <div class="overview-icon cyan">⬡</div>
+          <div>
+            <strong>10</strong>
+            <span data-en="Security Modules" data-ta="பாதுகாப்புக் கருவிகள்">Security Modules</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-icon blue">✧</div>
+          <div>
+            <strong>01</strong>
+            <span data-en="AI Assistant" data-ta="AI உதவியாளர்">AI Assistant</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-icon purple">◉</div>
+          <div>
+            <strong>02</strong>
+            <span data-en="Device Platforms" data-ta="சாதனத் தளங்கள்">Device Platforms</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-icon green">✓</div>
+          <div>
+            <strong>01</strong>
+            <span data-en="Prototype Version" data-ta="மாதிரி பதிப்பு">Prototype Version</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SECURITY MODULES -->
+
+    <section class="modules-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PROTECTION CENTER</p>
+
+          <h2 data-en="Explore Security Tools" data-ta="பாதுகாப்புக் கருவிகளைப் பாருங்கள்">
+            Explore Security Tools
+          </h2>
+
+          <p class="section-description"
+             data-en="Choose a module to explore its features."
+             data-ta="ஒவ்வொரு கருவியின் அம்சங்களையும் அறியத் தேர்ந்தெடுங்கள்.">
+            Choose a module to explore its features.
+          </p>
+        </div>
+
+        <span class="module-count">10 AVAILABLE</span>
+      </div>
+
+      <section class="module-grid" id="module-grid" aria-label="Security modules">
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon cyan">↗</div>
+            <span class="card-number">01 / 10</span>
+          </div>
+          <h3 data-en="Phishing Detector" data-ta="பிஷிங் சரிபார்ப்பு">Phishing Detector</h3>
+          <p data-en="Review suspicious website links and learn common phishing warning signs."
+             data-ta="சந்தேகமான இணைய இணைப்புகளையும் பிஷிங் எச்சரிக்கை அறிகுறிகளையும் அறியுங்கள்.">
+            Review suspicious website links and learn common phishing warning signs.
+          </p>
+          <button class="text-button" data-tool="Phishing Detector" type="button">
+            <span data-en="Open Detector" data-ta="சரிபார்ப்பைத் திற">Open Detector</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon purple">▧</div>
+            <span class="card-number">02 / 10</span>
+          </div>
+          <h3 data-en="Deepfake Checker" data-ta="டீப்ஃபேக் சரிபார்ப்பு">Deepfake Checker</h3>
+          <p data-en="Learn about image and video authenticity indicators."
+             data-ta="படம் மற்றும் வீடியோவின் நம்பகத்தன்மை அறிகுறிகளை அறியுங்கள்.">
+            Learn about image and video authenticity indicators.
+          </p>
+          <button class="text-button" data-tool="Deepfake Checker" type="button">
+            <span data-en="Explore Module" data-ta="கருவியைப் பார்க்க">Explore Module</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon blue">▤</div>
+            <span class="card-number">03 / 10</span>
+          </div>
+          <h3 data-en="File Protection" data-ta="கோப்பு பாதுகாப்பு">File Protection</h3>
+          <p data-en="Compare SHA-256 hashes to identify unexpected file changes."
+             data-ta="கோப்பில் எதிர்பாராத மாற்றங்கள் ஏற்பட்டுள்ளனவா என்பதை SHA-256 மூலம் ஒப்பிடுங்கள்.">
+            Compare SHA-256 hashes to identify unexpected file changes.
+          </p>
+          <button class="text-button" data-tool="File Protection" type="button">
+            <span data-en="Explore Module" data-ta="கருவியைப் பார்க்க">Explore Module</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon green">⌑</div>
+            <span class="card-number">04 / 10</span>
+          </div>
+          <h3 data-en="Login Security" data-ta="உள்நுழைவு பாதுகாப்பு">Login Security</h3>
+          <p data-en="Understand secure sign-in, password hashing and two-factor authentication."
+             data-ta="பாதுகாப்பான உள்நுழைவு, கடவுச்சொல் பாதுகாப்பு மற்றும் 2FA பற்றி அறியுங்கள்.">
+            Understand secure sign-in, password hashing and two-factor authentication.
+          </p>
+          <button class="text-button" data-tool="Login Security" type="button">
+            <span data-en="Explore Module" data-ta="கருவியைப் பார்க்க">Explore Module</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon orange">▣</div>
+            <span class="card-number">05 / 10</span>
+          </div>
+          <h3 data-en="App Privacy Checker" data-ta="செயலி தனியுரிமை சரிபார்ப்பு">App Privacy Checker</h3>
+          <p data-en="Understand camera, microphone, location and other permissions."
+             data-ta="Camera, Microphone, Location உள்ளிட்ட அனுமதிகளைப் புரிந்துகொள்ளுங்கள்.">
+            Understand camera, microphone, location and other permissions.
+          </p>
+          <button class="text-button" data-tool="App Privacy Checker" type="button">
+            <span data-en="Explore Module" data-ta="கருவியைப் பார்க்க">Explore Module</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon red">!</div>
+            <span class="card-number">06 / 10</span>
+          </div>
+          <h3 data-en="Scam Awareness Center" data-ta="மோசடி விழிப்புணர்வு மையம்">Scam Awareness Center</h3>
+          <p data-en="Learn warning signs in payment, shopping and message scams."
+             data-ta="பணம் செலுத்துதல், ஷாப்பிங் மற்றும் செய்தி மோசடிகளின் அறிகுறிகளை அறியுங்கள்.">
+            Learn warning signs in payment, shopping and message scams.
+          </p>
+          <button class="text-button" data-tool="Scam Awareness Center" type="button">
+            <span data-en="Explore Module" data-ta="கருவியைப் பார்க்க">Explore Module</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon yellow">⌘</div>
+            <span class="card-number">07 / 10</span>
+          </div>
+          <h3 data-en="Password Health Checker" data-ta="கடவுச்சொல் பாதுகாப்பு சரிபார்ப்பு">Password Health Checker</h3>
+          <p data-en="Estimate password strength locally and learn safer practices."
+             data-ta="கடவுச்சொல்லின் வலிமையை உங்கள் சாதனத்திலேயே மதிப்பிட்டு பாதுகாப்பான முறைகளை அறியுங்கள்.">
+            Estimate password strength locally and learn safer practices.
+          </p>
+          <button class="text-button" data-tool="Password Health Checker" type="button">
+            <span data-en="Explore Module" data-ta="கருவியைப் பார்க்க">Explore Module</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card">
+          <div class="card-top">
+            <div class="module-icon blue">?</div>
+            <span class="card-number">08 / 10</span>
+          </div>
+          <h3 data-en="Cyber Help Center" data-ta="சைபர் உதவி மையம்">Cyber Help Center</h3>
+          <p data-en="Find trusted guidance and official cybercrime reporting resources."
+             data-ta="நம்பகமான வழிகாட்டுதல்களையும் அதிகாரப்பூர்வ சைபர் குற்றப் புகார் வழிகளையும் அறியுங்கள்.">
+            Find trusted guidance and official cybercrime reporting resources.
+          </p>
+          <button class="text-button" data-tool="Cyber Help Center" type="button">
+            <span data-en="Get Help" data-ta="உதவி பெறுங்கள்">Get Help</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card featured-card">
+          <div class="card-top">
+            <div class="module-icon cyan">◉</div>
+            <span class="card-number">09 / 10</span>
+          </div>
+          <h3>CAMSHIELD</h3>
+          <p data-en="Understand camera permission and activity information provided by supported devices."
+             data-ta="ஆதரிக்கப்படும் சாதனங்கள் வழங்கும் கேமரா அனுமதி மற்றும் பயன்பாட்டுத் தகவல்களை அறியுங்கள்.">
+            Understand camera permission and activity information provided by supported devices.
+          </p>
+          <button class="text-button" data-tool="CAMSHIELD" type="button">
+            <span data-en="Open CAMSHIELD" data-ta="CAMSHIELD திறக்க">Open CAMSHIELD</span><span>→</span>
+          </button>
+        </article>
+
+        <article class="module-card featured-card ai-card">
+          <div class="card-top">
+            <div class="module-icon purple">✧</div>
+            <span class="card-number">10 / 10</span>
+          </div>
+          <h3>CYBER AI GUIDE</h3>
+          <p data-en="Describe your technical problem and get beginner-friendly guidance."
+             data-ta="உங்கள் தொழில்நுட்பப் பிரச்சினையைச் சொல்லி எளிய வழிகாட்டுதலைப் பெறுங்கள்.">
+            Describe your technical problem and get beginner-friendly guidance.
+          </p>
+          <button class="text-button" data-tool="CYBER AI GUIDE" type="button">
+            <span data-en="Talk to AI Guide" data-ta="AI வழிகாட்டியிடம் பேசு">Talk to AI Guide</span><span>→</span>
+          </button>
+        </article>
+
+      </section>
+
+    </section>
+
+    <!-- MODULE CONTENT PANEL -->
+
+    <section class="tool-panel" id="tool-panel" hidden>
+
+      <button class="back-button" id="back-button" type="button">
+        ←
+        <span data-en="Back to dashboard" data-ta="டாஷ்போர்டுக்குத் திரும்பு">
+          Back to dashboard
+        </span>
+      </button>
+
+      <p class="eyebrow">CYBER GUARD X MODULE</p>
+
+      <h2 id="panel-title">Security module</h2>
+
+      <p id="panel-description"></p>
+
+      <div id="module-content"></div>
+
+      <div class="notice">
+        <strong data-en="Prototype notice" data-ta="மாதிரி மென்பொருள் அறிவிப்பு">
+          Prototype notice
+        </strong>
+
+        <p data-en="This is an early prototype. It does not inspect every app or automatically repair your device. Review suggested actions before making changes."
+           data-ta="இது ஆரம்பகட்ட மாதிரி. எல்லா செயலிகளையும் ஆய்வு செய்யவோ சாதனத்தைத் தானாகச் சரிசெய்யவோ முடியாது. மாற்றங்களைச் செய்வதற்கு முன் பரிந்துரைகளைச் சரிபார்க்கவும்.">
+          This is an early prototype. It does not inspect every app or automatically repair your device. Review suggested actions before making changes.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+      <div class="footer-brand">
+        <span class="brand-mark">⬡</span>
+        <strong>CYBER GUARD X</strong>
+      </div>
+
+      <p data-en="Your Digital World. Your Protection."
+         data-ta="உங்கள் டிஜிட்டல் உலகம். உங்கள் பாதுகாப்பு.">
+        Your Digital World. Your Protection.
+      </p>
+
+      <p class="footer-note"
+         data-en="Educational prototype. Verify important security warnings with trusted sources."
+         data-ta="கல்வி நோக்கிலான மாதிரி. முக்கியமான பாதுகாப்பு எச்சரிக்கைகளை நம்பகமான ஆதாரங்கள் மூலம் சரிபார்க்கவும்.">
+        Educational prototype. Verify important security warnings with trusted sources.
+      </p>
+
+    </footer>
+
+  </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+<!-- MOBILE HAMBURGER INTERACTION -->
+
+<script>
+(() => {
+  const menuButton = document.getElementById("menu-toggle");
+  const sidebar = document.getElementById("main-sidebar");
+  const backdrop = document.getElementById("sidebar-backdrop");
+
+  if (!menuButton || !sidebar || !backdrop) return;
+
+  function setMenu(open) {
+    sidebar.classList.toggle("open", open);
+    menuButton.classList.toggle("active", open);
+    backdrop.classList.toggle("active", open);
+    document.body.classList.toggle("menu-open", open);
+
+    menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.setAttribute(
+      "aria-label",
+      open ? "Close navigation menu" : "Open navigation menu"
+    );
+  }
+
+  menuButton.addEventListener("click", () => {
+    setMenu(!sidebar.classList.contains("open"));
+  });
+
+  backdrop.addEventListener("click", () => {
+    setMenu(false);
+  });
+
+  sidebar.querySelectorAll("[data-tool], [data-home]").forEach((item) => {
+    item.addEventListener("click", () => setMenu(false));
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") setMenu(false);
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 760) setMenu(false);
+  });
+})();
+</script>
+
+</body>
+</html>

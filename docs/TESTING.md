@@ -1,0 +1,1 @@
+# Basic testing\n\n1. Open frontend/index.html in a browser.\n2. Toggle Tamil / English.\n3. Open CAMSHIELD and switch between Windows and Android guidance.\n4. Open CYBER AI GUIDE and test a camera or Wi-Fi question.\n5. Confirm that prototype limitations are visible.\n

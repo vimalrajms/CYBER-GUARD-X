@@ -1,0 +1,1 @@
+# CYBER GUARD X\n\nBilingual web-first cybersecurity awareness prototype with CAMSHIELD and CYBER AI GUIDE previews. Future work includes OS companion apps and a properly secured AI backend.\n

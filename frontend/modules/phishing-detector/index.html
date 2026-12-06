@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="CYBER GUARD X AI Phishing Detector - Local URL security analysis."
+    >
+
+    <meta name="theme-color" content="#06111d">
+
+    <title>AI Phishing Detector | CYBER GUARD X</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MAIN HEADER -->
+    <header class="top-header">
+
+        <button
+    class="menu-button"
+    id="menu-button"
+    type="button"
+    aria-label="Open menu"
+    aria-expanded="false"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+        <a href="../../index.html" class="brand">
+            CYBER GUARD <span>X</span>
+        </a>
+        <a href="../../index.html" class="dashboard-back">
+    <span>←</span>
+    <span>BACK TO DASHBOARD</span>
+</a>
+
+        <button class="search-button" id="search-button"
+            type="button" aria-label="Search">
+            ⌕
+        </button>
+
+    </header>
+    <!-- SIDEBAR -->
+<aside class="module-sidebar" id="module-sidebar">
+
+    <div class="sidebar-heading">
+        <span>CYBER GUARD X</span>
+        <span class="sidebar-version">MODULE 01</span>
+    </div>
+
+    <p class="sidebar-label">NAVIGATION SYSTEM</p>
+
+    <a href="../../index.html" class="sidebar-link">
+        <span>⌂</span>
+        <span>Dashboard Home</span>
+    </a>
+
+    <a href="#phishing-form" class="sidebar-link">
+        <span>⌕</span>
+        <span>URL Analysis</span>
+    </a>
+
+    <a href="#result-card" class="sidebar-link">
+        <span>◈</span>
+        <span>Analysis Results</span>
+    </a>
+
+    <a href="#radar-container" class="sidebar-link">
+        <span>◎</span>
+        <span>Radar Scanner</span>
+    </a>
+
+    <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+    </div>
+
+</aside>
+
+<button
+    class="menu-backdrop"
+    id="menu-backdrop"
+    type="button"
+    aria-label="Close navigation menu"
+    tabindex="-1"
+></button>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-container">
+
+        <!-- PAGE TITLE -->
+        <section class="page-heading">
+
+            <p class="system-label">CYBER SECURITY MODULE / 01</p>
+
+            <h1>AI PHISHING DETECTOR</h1>
+
+            <p class="page-description">
+                Intelligent URL Inspection & Risk Assessment
+            </p>
+
+        </section>
+
+
+        <!-- RADAR SCANNER -->
+        <section class="radar-panel">
+
+            <div class="radar-top-info">
+                <span>LIVE RADAR SYSTEM</span>
+                <span class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM READY
+                </span>
+            </div>
+
+            <div class="radar-container" id="radar-container">
+
+                <div class="radar-circle radar-circle-one"></div>
+                <div class="radar-circle radar-circle-two"></div>
+                <div class="radar-circle radar-circle-three"></div>
+                <div class="radar-circle radar-circle-four"></div>
+
+                <div class="radar-cross horizontal"></div>
+                <div class="radar-cross vertical"></div>
+
+                <div class="radar-sweep"></div>
+
+                <div class="radar-center">
+                    <div class="radar-core">
+                        <span>GX</span>
+                    </div>
+                </div>
+
+                <div class="radar-marker marker-one"></div>
+                <div class="radar-marker marker-two"></div>
+                <div class="radar-marker marker-three"></div>
+
+            </div>
+
+            <div class="radar-footer">
+                <span>SCANNING ENGINE</span>
+                <span id="scanner-status">AWAITING INPUT</span>
+            </div>
+
+        </section>
+
+
+        <!-- URL ANALYSIS -->
+        <section class="hud-card url-analysis-card">
+
+            <div class="card-heading">
+
+                <div class="card-icon">⌕</div>
+
+                <div>
+                    <h2>URL ANALYSIS</h2>
+                    <p>Inspect a suspicious website address</p>
+                </div>
+
+                <span class="card-code">01 / GX</span>
+
+            </div>
+
+            <form id="phishing-form">
+
+                <label for="phishing-url">
+                    ENTER WEBSITE URL
+                </label>
+
+                <div class="url-input-wrapper">
+
+                    <span class="input-icon">↗</span>
+
+                    <input
+                        type="text"
+                        id="phishing-url"
+                        name="url"
+                        placeholder="https://example.com"
+                        maxlength="2048"
+                        autocomplete="off"
+                        spellcheck="false"
+                        required
+                    >
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="scan-button"
+                    id="scan-button"
+                >
+                    <span class="button-icon">⌕</span>
+                    ANALYSE URL
+                    <span class="button-arrow">→</span>
+                </button>
+
+            </form>
+
+            <div class="analysis-progress" id="analysis-progress" hidden>
+
+                <div class="progress-information">
+                    <span id="progress-message">ANALYSING URL...</span>
+                    <span id="progress-percent">0%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ANALYSIS RESULT -->
+        <section class="hud-card result-card" id="result-card" hidden>
+
+            <div class="card-heading">
+
+                <div class="card-icon">◈</div>
+
+                <div>
+                    <h2>ANALYSIS RESULT</h2>
+                    <p>URL inspection report</p>
+                </div>
+
+                <span class="card-code">02 / GX</span>
+
+            </div>
+
+            <div class="result-status" id="result-status">
+                WAITING FOR ANALYSIS
+            </div>
+
+            <div class="result-details">
+
+                <div class="detail-item">
+                    <span>DOMAIN</span>
+                    <strong id="result-domain">---</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>RISK LEVEL</span>
+                    <strong id="result-risk">---</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>WARNING COUNT</span>
+                    <strong id="result-count">0</strong>
+                </div>
+
+            </div>
+
+            <div class="indicator-section">
+
+                <h3>SUSPICIOUS INDICATORS</h3>
+
+                <ul id="indicator-list">
+                    <li>No analysis performed yet.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- RISK ASSESSMENT -->
+        <section class="hud-card risk-card">
+
+            <div class="card-heading">
+
+                <div class="card-icon">⌖</div>
+
+                <div>
+                    <h2>RISK ASSESSMENT</h2>
+                    <p>Security awareness information</p>
+                </div>
+
+                <span class="card-code">03 / GX</span>
+
+            </div>
+
+            <div class="risk-information">
+
+                <div class="risk-symbol">
+                    ◉
+                </div>
+
+                <div class="risk-text">
+
+                    <h3>URL SECURITY MONITOR</h3>
+
+                    <p>
+                        The detector checks common URL warning signs
+                        using local browser-side analysis.
+                    </p>
+
+                    <p>
+                        This is not a live threat intelligence database.
+                        A clean result does not guarantee website safety.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SYSTEM INFORMATION -->
+        <section class="system-information">
+
+            <div class="system-info-item">
+                <span class="info-dot"></span>
+                LOCAL ANALYSIS
+            </div>
+
+            <div class="system-info-item">
+                <span class="info-dot"></span>
+                NO URL AUTO OPENING
+            </div>
+
+            <div class="system-info-item">
+                <span class="info-dot"></span>
+                CYBER GUARD X
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="page-footer">
+        <p>CYBER GUARD X</p>
+        <span>LEARN • DETECT • PROTECT</span>
+    </footer>
+
+
+    <!-- PHISHING MODULE JAVASCRIPT -->
+    <script src="app.js" defer></script>
+
+</body>
+</html>
