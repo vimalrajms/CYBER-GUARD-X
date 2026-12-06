@@ -1,23 +1,27 @@
 # CYBER GUARD X
 
-Starter project for a bilingual digital-safety learning platform.
+A Cyber Security Learning and Awareness Platform.
 
-## Open the frontend
-Open `frontend/index.html` in a browser, or from PowerShell at the project root run:
+## Modules
 
-    start .\frontend\index.html
+- Phishing URL Detector
+- AI Security Guide
+- CAMSHIELD
+- Security Dashboard
 
-## Optional backend
-From the project root:
+## Project Structure
 
-    py -m venv .venv
-    .venv\Scripts\Activate.ps1
-    pip install -r backend\requirements.txt
-    uvicorn backend.main:app --reload
+- frontend/ - HTML, CSS and JavaScript
+- backend/ - Backend services
+- docs/ - Project documentation
 
-Then visit `http://127.0.0.1:8000/api/health`.
+## Technologies
 
-## Important prototype limits
-- CAMSHIELD currently provides operating-system privacy-setting guidance only. It does not read full camera usage history from Windows or Android.
-- CYBER AI GUIDE currently uses simple local keyword-based sample guidance. It is not connected to a real AI model yet.
-- Do not enter passwords, OTPs, or other private information.
+- HTML
+- CSS
+- JavaScript
+- Python
+
+## Disclaimer
+
+This project is intended for educational and ethical cybersecurity awareness purposes only.
